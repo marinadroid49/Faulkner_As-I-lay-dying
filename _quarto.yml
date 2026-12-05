@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: ./docs
+website:
+  title: "Faulkner_As I lay dying"
+  navbar: 
+    title: "Narrators"
+    left:
+      - href: index.qmd
+        text: Home
+      - text: "Characters"
+        menu:
+          - href: darl.qmd
+            text: "Darl Bundren"
+          - href: jewel.qmd
+            text: "Jewel Bundren"
+          - href: vardaman.qmd
+            text: "Vardaman Bundren"
+      - href: interaction_network.qmd
+        text: "Narrator interaction network"
+
+format:
+  html:
+    theme: brand
+    css: styles.css
+    toc: true
+
+editor: visual
+

@@ -1,0 +1,16 @@
+---
+title: "Narrator interaction network"
+---
+
+![](images/clipboard-408444491.png)
+
+::: callout-note
+Note that character interaction network graphs for novels and plays are *insufficient without semantic analysis* of the larger body of text.
+:::
+
+| Narrator | Number of monologues |
+|----------------|----------|
+| Darl | 19 |
+| Jewel | 1 |
+| Vardaman | 10 |
+
